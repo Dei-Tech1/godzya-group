@@ -16,13 +16,10 @@ const GODZYA_CONFIG = {
   defaultLanguage:
     "EN",
 
-  languages: [
-    "EN",
-    "FR",
-    "ES",
-    "PT",
-    "DE"
-  ]
+ languages: [
+  "EN",
+  "FR"
+]
 
 };
 
