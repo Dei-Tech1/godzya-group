@@ -745,7 +745,7 @@ godzyaTranslate(language);
    VERSION 1.0
 ===================================================== */
 
-const GODZYA_LANGUAGES = ["en", "fr", "es", "pt", "de"];
+const GODZYA_LANGUAGES = ["en", "fr"];
 
 function godzyaTranslate(language) {
 
