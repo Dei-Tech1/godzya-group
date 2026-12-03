@@ -567,9 +567,9 @@ function initializeGodzya() {
     localStorage.getItem("godzyaLanguage") || "en";
 
   // Check that the language is supported
-  const supportedLanguages = [
-    "en", "fr", "es", "pt", "de"
-  ];
+ const supportedLanguages = [
+  "en", "fr"
+];
 
   const activeLanguage =
     supportedLanguages.includes(savedLanguage)
