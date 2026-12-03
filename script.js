@@ -130,6 +130,8 @@ expCtaButton: "Start a Conversation →"
     navExpertise: "Nos Expertises",
     navWork: "Nos Réalisations",
     navContact: "Contactez-nous",
+navAbout: "À propos",
+navConnect: "GODZYA CONNECT",
 heroSloganStart: "Nous construisons. Vous",
 heroSloganEnd: "grandissez.",
 heroDescription: "GODZYA GROUP aide les entreprises à transformer leurs idées, leurs données et la technologie en solutions concrètes qui favorisent leur développement.",
